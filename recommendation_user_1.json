@@ -1,0 +1,96 @@
+{
+  "user_profile": {
+    "user_portrait": "这是一位18岁以下的女性高中生，兼具青少年的纯真感与早熟的思辨力。她对深刻人性刻画（如《飞越疯人院》《雨人》《Awakenings》）和温暖治愈系经典（如《玩具总动员》《虫虫危机》《音乐之声》）同样热衷，展现出超越年龄的情感共情力与审美包容性。她偏好具有强烈叙事张力、人文温度和艺术质感的作品，不排斥年代较远的经典，且对动画、音乐剧、成长题材有明显倾向。其5星评分覆盖跨度极大（1959–1998），说明评价标准重在情感共鸣与主题深度，而非技术新旧或商业热度。",
+    "preferred_genres": [
+      "Drama",
+      "Animation",
+      "Musical",
+      "Comedy",
+      "Children's"
+    ],
+    "rating_threshold": 3.5,
+    "exploration_willingness": "high"
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "movie_id": 745,
+      "title": "Close Shave, A (1995)",
+      "genres": "Animation|Comedy|Thriller",
+      "avg_rating": 4.52,
+      "recommendation_reason": "你热爱《玩具总动员》的巧思与《飞越疯人院》的张力——这部定格动画神作用羊毛剪刀制造悬疑、用沉默狗狗传递深情，幽默不浅薄，紧张有温度，正是你审美包容性与思辨力的完美镜像。"
+    },
+    {
+      "rank": 2,
+      "movie_id": 670,
+      "title": "World of Apu, The (Apur Sansar) (1959)",
+      "genres": "Drama",
+      "avg_rating": 4.41,
+      "recommendation_reason": "你被《Awakenings》中生命苏醒的震颤打动——而《阿普的世界》以诗意长镜头凝视一个少年成为父亲、诗人与哀悼者的瞬间，那种静默中的成长重量，正呼应你早熟思辨力下对存在本质的温柔叩问。"
+    },
+    {
+      "rank": 3,
+      "movie_id": 1148,
+      "title": "Wrong Trousers, The (1993)",
+      "genres": "Animation|Comedy",
+      "avg_rating": 4.51,
+      "recommendation_reason": "你既为《虫虫危机》的勇气落泪，也懂《雨人》里秩序背后的孤独——这部Wallace & Gromit杰作用会走路的机械裤颠覆日常，用Gromit一个眼神承载千言万语，治愈感藏在齿轮咬合的精准幽默里。"
+    },
+    {
+      "rank": 4,
+      "movie_id": 668,
+      "title": "Pather Panchali (1955)",
+      "genres": "Drama",
+      "avg_rating": 4.4,
+      "recommendation_reason": "你欣赏《音乐之声》的纯真力量——而《乡村一日》用孩童阿普的赤脚丈量贫瘠大地，蝉鸣、风铃、偷食芒果的颤抖手指，全是未经修饰的生命诗学，恰好映照你未被世故稀释的共情锐度。"
+    },
+    {
+      "rank": 5,
+      "movie_id": 1193,
+      "title": "One Flew Over the Cuckoo's Nest (1975)",
+      "genres": "Drama",
+      "avg_rating": 4.39,
+      "recommendation_reason": "你给《飞越疯人院》打了5星——这不是巧合：麦克墨菲的笑声是刺向规训的匕首，酋长的沉默是未被驯服的灵魂回响，整部电影如你一样，在纯真表象下燃烧着对自由最炽热的思辨。"
+    },
+    {
+      "rank": 6,
+      "movie_id": 1207,
+      "title": "To Kill a Mockingbird (1962)",
+      "genres": "Drama",
+      "avg_rating": 4.43,
+      "recommendation_reason": "你偏爱温暖治愈却拒绝甜腻——斯科特蹲在门廊看世界的角度，就像你用高中生的眼睛解构成人世界的偏见；阿提克斯那句‘你永远无法真正理解一个人’，正是你共情力最沉静的注脚。"
+    },
+    {
+      "rank": 7,
+      "movie_id": 912,
+      "title": "Casablanca (1942)",
+      "genres": "Drama|Romance|War",
+      "avg_rating": 4.41,
+      "recommendation_reason": "你被《玩具总动员》的忠诚与《Awakenings》的牺牲深深触动——《卡萨布兰卡》里里克熄灭烛火转身走进雨夜，不是放弃爱，而是把爱升华为更辽阔的人文担当，这种克制的浪漫，你一定懂。"
+    },
+    {
+      "rank": 8,
+      "movie_id": 2019,
+      "title": "Seven Samurai (The Magnificent Seven) (Shichinin no samurai) (1954)",
+      "genres": "Action|Drama",
+      "avg_rating": 4.56,
+      "recommendation_reason": "你欣赏《虫虫危机》中弱小者联合的力量——七位武士不是神话英雄，而是疲惫、犹豫、甚至怯懦的凡人，他们用尊严守护稻田的弧光，恰如你在教室里悄悄捍卫的每一份真实与温柔。"
+    },
+    {
+      "rank": 9,
+      "movie_id": 318,
+      "title": "Shawshank Redemption, The (1994)",
+      "genres": "Drama",
+      "avg_rating": 4.55,
+      "recommendation_reason": "你给跨越三十年的经典打5星——安迪在暴雨中张开双臂的瞬间，不是俗套胜利，而是理性与希望在绝境中结出的果实，这种静水深流的坚韧，与你边写作业边思考生命意义的姿态如此相似。"
+    },
+    {
+      "rank": 10,
+      "movie_id": 527,
+      "title": "Schindler's List (1993)",
+      "genres": "Drama|War",
+      "avg_rating": 4.51,
+      "recommendation_reason": "你被《雨人》中纯粹人性击中——辛德勒名单上名字的钢笔划痕，不是宏大叙事，而是‘救一人即救全世界’的具身实践，这份沉重中的微光，值得你以早熟思辨力郑重凝视。"
+    }
+  ]
+}
